@@ -18,19 +18,27 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta"><strong>Hour Time</strong> &middot; Effective 20 July 2026</p>
+<p class="meta"><strong>Hour Time</strong> &middot; Effective 26 November 2026</p>
 
 <div class="callout">
-  <strong>In short:</strong> Hour Time stores your data in <em>your own</em> private
-  iCloud account. The developer does not operate any servers, does not have access to
-  your data, and does not collect, sell, or share it. There are no accounts, no
-  advertising, and no analytics or tracking SDKs.
+  <strong>In short:</strong> On iPhone, Hour Time stores your data in <em>your own</em>
+  private iCloud account. On Android, it stores your data on your device, and it can be
+  backed up with your own Google account through Android's backup. The developer does not
+  operate any servers, does not have access to your data, and does not collect, sell, or
+  share it. There are no accounts and no advertising. On iPhone, there are no analytics or
+  tracking SDKs. On Android, the app uses no analytics or advertising SDKs; it includes
+  Google Play's billing and in-app review libraries, which communicate with Google Play
+  under Google's privacy policy.
 </div>
 
 <p>
   This policy explains how the Hour Time app ("Hour Time", "the app") handles
   information. Hour Time is a personal field-visit and outreach tracking tool. It is
   published by Victor Pacheco ("we", "us", "I").
+</p>
+<p>
+  This policy covers Hour Time for iPhone and for Android. Where the two apps differ, it
+  says which one it means.
 </p>
 
 <hr>
@@ -42,7 +50,7 @@
 </p>
 <ul>
   <li><strong>People you add:</strong> name, and optionally address, phone number, preferred language, a status label, and free-form notes.</li>
-  <li><strong>Map coordinates:</strong> if you enter an address, the app converts it to an approximate map location (latitude/longitude) so it can show a pin.</li>
+  <li><strong>Map coordinates (iPhone only):</strong> if you enter an address, the app converts it to an approximate map location (latitude/longitude) so it can show a pin. The Android app has no map and stores no coordinates; an address is stored only as the text you typed.</li>
   <li><strong>Visits:</strong> dates and optional notes about a visit.</li>
   <li><strong>Reminders:</strong> titles, due dates, notes, and completion status.</li>
   <li><strong>Time entries and monthly reports:</strong> dates, durations, activity types, counts, and optional notes.</li>
@@ -50,20 +58,28 @@
 </ul>
 
 <div class="callout">
-  <strong>Where this data lives:</strong> All of the above is stored on your device and
-  in your personal, private iCloud account (Apple CloudKit), which syncs it across your
-  own Apple devices. It is <strong>not</strong> sent to the developer or to any
-  third-party server that we operate. We cannot see it.
+  <strong>Where this data lives:</strong> All of the above is stored on your device. On
+  iPhone, it is also stored in your personal, private iCloud account (Apple CloudKit),
+  which syncs it across your own Apple devices. On Android, if Android backup is turned on
+  for your phone, Android also saves a copy of the app's data to your own Google account
+  (Google Drive), so it can come back when you set up a new phone or reinstall. That
+  backup is made and held by Google for you. The Android app does not sync between
+  devices, or with the iPhone app. Your data is <strong>not</strong> sent to the
+  developer or to any third-party server that we operate. We cannot see it.
 </div>
 
 <h2>2. Information the developer collects</h2>
 <p>
   <strong>None.</strong> Hour Time has no user accounts, no login, and no
   developer-operated backend. We do not collect, receive, store, or have access to your
-  app data, and we do not use analytics, advertising, or third-party tracking tools.
+  app data, and we do not use analytics, advertising, or third-party tracking tools. On
+  Android, the only libraries in the app that talk to an outside service are Google Play's
+  billing and in-app review libraries (see Section&nbsp;3).
 </p>
 
 <h2>3. Third-party services</h2>
+
+<h3>On iPhone</h3>
 <p>
   Hour Time relies only on Apple's own services, which are governed by
   <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>:
@@ -73,15 +89,40 @@
   <li><strong>Apple location &amp; geocoding</strong> — when you enter an address, the address text is sent to Apple's geocoding service to obtain map coordinates. Map features also use your device location (see below).</li>
   <li><strong>Apple StoreKit / App Store</strong> — if you make the one-time in-app purchase to unlock the full version, the transaction is processed by Apple. We do not receive your name, card number, or other payment details.</li>
 </ul>
-<p>We do not integrate any non-Apple SDKs, and we do not share your data with anyone.</p>
+<p>In the iPhone app, we do not integrate any non-Apple SDKs, and we do not share your data with anyone.</p>
+
+<h3>On Android</h3>
+<p>
+  Hour Time relies only on Google's own services, which are governed by
+  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>:
+</p>
+<ul>
+  <li><strong>Android backup (Google Drive)</strong> — stores a backup copy of the app's data in your own Google account, if you have backup turned on in Android settings.</li>
+  <li><strong>Google Play billing</strong> — if you make the one-time in-app purchase to unlock the full version, the transaction is processed by Google Play. We do not receive your name, card number, or other payment details. The app only learns from Google Play whether the purchase is owned.</li>
+  <li><strong>Google Play In-App Review</strong> — the app may show Google Play's own review prompt. Google Play shows and handles it. Hour Time sends no data to it.</li>
+  <li><strong>Google Maps</strong> — if you tap Directions on a person with an address, the app opens a Google Maps link with that address, and Google Maps handles it. The app has no Maps SDK and makes no request itself.</li>
+</ul>
+<p>
+  The Android app includes Google Play's billing and in-app review libraries. They
+  communicate with Google Play under
+  <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, not through
+  anything we operate. We use no analytics or advertising SDKs, and we do not share your
+  data with anyone.
+</p>
 
 <h2>4. Location</h2>
 <p>
-  If you use the map, Hour Time requests permission to access your device location
-  <em>while you are using the app</em> ("When In Use"). This is used only to center the
-  map and show people near you. Your live location is not stored in your records and is
-  not transmitted to the developer. You can decline or revoke this permission at any
-  time in the iOS Settings app; the rest of the app continues to work without it.
+  On iPhone, if you use the map, Hour Time requests permission to access your device
+  location <em>while you are using the app</em> ("When In Use"). This is used only to
+  center the map and show people near you. Your live location is not stored in your
+  records and is not transmitted to the developer. You can decline or revoke this
+  permission at any time in the iOS Settings app; the rest of the app continues to work
+  without it.
+</p>
+<p>
+  On Android, Hour Time asks for <strong>no location permission</strong> and does not use
+  your location at all. The app has no map. Directions open in Google Maps, which asks for
+  its own permissions under its own policy.
 </p>
 
 <h2>5. Notifications</h2>
@@ -90,16 +131,25 @@
   your device. These are generated on-device and are not sent through, or visible to,
   the developer.
 </p>
+<p>
+  On Android 13 and later, the app asks for the notification permission the first time
+  you save a reminder. You can decline or change it at any time in Android Settings, under
+  Apps, Hour Time, Notifications. Without it, reminders are saved but no notification is
+  shown. The Android app also uses Android's alarm permission so reminders arrive on time,
+  and it re-sets them after a restart.
+</p>
 
 <h2>6. Data retention and deletion</h2>
 <p>
-  Because your data lives in your own device storage and iCloud account, you are in
-  control of it:
+  Because your data lives in your own device storage and in your own iCloud account
+  (iPhone) or Google account backup (Android), you are in control of it:
 </p>
 <ul>
   <li>Delete individual records (people, visits, reminders, entries) within the app at any time.</li>
-  <li>Delete the app to remove its local data from a device.</li>
-  <li>Manage or delete the app's iCloud data through the iOS Settings app under your Apple Account &rarr; iCloud.</li>
+  <li>On iPhone, delete the app to remove its local data from a device.</li>
+  <li>On iPhone, manage or delete the app's iCloud data through the iOS Settings app under your Apple Account &rarr; iCloud.</li>
+  <li>On Android, clear the app's storage (Settings, Apps, Hour Time, Storage, Clear data) or uninstall the app to remove its local data from a device.</li>
+  <li>On Android, to delete the backup copy, open the Google Drive app, go to Settings, then Backup, and remove the backup, or use your Google Account's backup settings.</li>
 </ul>
 <p>
   We do not hold copies of your data, so there is nothing for the developer to retain or
@@ -115,19 +165,22 @@
 
 <h2>8. Security</h2>
 <p>
-  Your data is protected by the security of your device and your Apple account,
-  including any device passcode, Face ID/Touch ID, and Apple's iCloud protections. We
-  recommend keeping your device and Apple account secured. No method of storage is
-  perfectly secure, but because the developer holds none of your data, there is no
-  central store for us to be breached.
+  On iPhone, your data is protected by the security of your device and your Apple
+  account, including any device passcode, Face ID/Touch ID, and Apple's iCloud
+  protections. On Android, it is protected by the security of your device and your Google
+  account, including any device screen lock and Google's protections for backups. We
+  recommend keeping your device and your Apple or Google account secured. No method of
+  storage is perfectly secure, but because the developer holds none of your data, there
+  is no central store for us to be breached.
 </p>
 
 <h2>9. Your rights</h2>
 <p>
-  You can access, correct, export (via notes/records you control), and delete your
-  information directly in the app and through your iCloud account, as described in
-  Section&nbsp;6. If you have questions about your information, contact us using the
-  details below.
+  On iPhone, you can access, correct, export (via notes/records you control), and delete
+  your information directly in the app and through your iCloud account, as described in
+  Section&nbsp;6. On Android, you can access, correct, and delete your information
+  directly in the app, and delete the backup copy as described in Section&nbsp;6. If you
+  have questions about your information, contact us using the details below.
 </p>
 
 <h2>10. Changes to this policy</h2>
